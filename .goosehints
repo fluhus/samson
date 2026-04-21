@@ -1,0 +1,8 @@
+After every user prompt:
+1. Call get_game_state() to load current state
+2. Carry out the user's request, one action at a time
+3. Call update_game_state() with only the changed fields
+4. Call append_log() with a one-line summary of what happened
+5. Then narrate the outcome to the player
+
+For any skill check or combat, call roll_dice() and tell the player the result.

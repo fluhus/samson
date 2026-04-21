@@ -1,0 +1,20 @@
+{
+    "characters": {
+        "player": {
+            "name": "Samson the Hero",
+            "hp": 100,
+            "attack": "2d6"
+        },
+        "enemy": {
+            "name": "KishKish Karya",
+            "hp": 97,
+            "attack": "1d10"
+        }
+    },
+    "log": [
+        "Samson (the player) encounters a philistine soldier (the enemy).",
+        "I have loaded the current game state and am ready to assist you with your next actions. We left off after Samson (the player) encountering a philistine soldier (KishKish Karya).",
+        "Samson attacks KishKish Karya, dealing 3 damage. KishKish Karya HP is now 97.",
+        "Recapped current game state and prepared for next action."
+    ]
+}

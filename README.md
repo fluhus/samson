@@ -1,2 +1,7 @@
-# samson
-Having fun with LLMs
+# Samson
+
+Command:
+
+```
+goose run --recipe dm.yaml -s
+```
